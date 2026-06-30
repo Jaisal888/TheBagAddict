@@ -1,0 +1,6 @@
+{
+  "name": "The Bag Addict",
+  "description": "Premium e-commerce platform for fashionable, durable, and functional backpacks, laptop bags, and travel gear.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
